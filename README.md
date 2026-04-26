@@ -1,4 +1,4 @@
-# ScanForge (WebVuln Scanner)
+# Web_VulnScanner
 
 A modular web vulnerability scanner written in Python.
 
